@@ -111,7 +111,7 @@ export const DATA = {
       links: [
         { type: "GitHub", href: "https://github.com/PiyushTiwari684/Ai_Chat_App" },
       ],
-      image: "/images/projects/cursor-preview.png",
+      image: "/images/projects/AichatApp.png",
     },
     {
       title: "CareerRise — Full Stack Job Portal",
@@ -162,7 +162,7 @@ export const DATA = {
           href: "https://clientportal-frontend-396641227373.asia-south1.run.app",
         },
       ],
-      image: "/images/projects/clientportal-preview.png",
+      image: "/images/projects/EvaluationSystem.png",
     },
   ],
 
