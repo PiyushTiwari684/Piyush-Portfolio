@@ -103,7 +103,7 @@ export default function Hero() {
           href="#projects"
           className="group inline-flex items-center gap-2 rounded bg-cyan px-6 py-3 font-mono text-sm font-semibold text-navy hover:bg-cyan-hover transition-colors"
         >
-          View Projects
+          View My Work
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
         </a>
         <a
@@ -113,7 +113,7 @@ export default function Hero() {
           className="inline-flex items-center gap-2 rounded border border-cyan px-6 py-3 font-mono text-sm text-cyan hover:bg-cyan/10 transition-colors"
         >
           <Download size={16} />
-          Download Resume
+          View Resume
         </a>
       </motion.div>
 

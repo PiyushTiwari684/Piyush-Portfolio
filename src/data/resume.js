@@ -4,11 +4,11 @@ export const DATA = {
   url: "https://piyushtiwari.dev",
   location: "Delhi NCR, India",
   locationLink: "https://www.google.com/maps/place/Delhi+NCR",
-  description: "I build scalable web apps and AI-powered products.",
+  description: "I build scalable web apps and ship AI-powered products.",
   summary:
-    "I'm a Full Stack Developer based in Delhi NCR, currently building Reboo8 — an AI-powered B2B candidate evaluation platform. I specialize in building production-grade web applications end-to-end, from database schema design to deploying on GCP. I enjoy solving real problems with clean architecture and integrating cutting-edge AI into practical workflows.",
+    "I'm a Full Stack Developer based in Delhi NCR, currently building Reboo8 — a live AI-powered hiring platform used by real clients. I work across the full stack, from designing database schemas to shipping frontend features. I enjoy figuring out the right way to build something before writing a single line of code — which means a lot of research, a few whiteboards, and always asking why before how.",
   avatarUrl: "/images/piyush-avatar.jpg",
-  resumeUrl: "/resume/Piyush_Tiwari_Resume_2026.pdf",
+  resumeUrl: "https://drive.google.com/file/d/1NDfBgoIf48H62zBbrx_XOjFphtJjm4UR/view?usp=sharing",
 
   navbar: [
     { href: "#about", label: "About" },
@@ -19,7 +19,8 @@ export const DATA = {
   ],
 
   contact: {
-    email: "tiwaripiyush89555@gmail.com",
+    email: "work.piyushtiwari@gmail.com",
+    phone: "+91 75660 81799",
     social: {
       GitHub: {
         name: "GitHub",
@@ -49,17 +50,17 @@ export const DATA = {
       company: "Reboo8",
       href: "https://evalsystem-frontend-396641227373.asia-south1.run.app",
       badges: ["Full Time", "On-site"],
-      location: "Delhi, India",
+      location: "Delhi NCR, India",
       title: "Full Stack Developer",
       logoUrl: "/images/reboo8-logo.png",
-      start: "September 2025",
+      start: "Sep 2025",
       end: "Present",
       description: [
-        "Built complete ClientPortal — multi-tenant B2B admin dashboard with candidate pipeline management, billing plans (Starter/Growth/Enterprise), support ticketing, real-time notifications, and embeddable job widget",
-        "Engineered AI-powered assessment and interview modules integrating Groq (LLaMA) for candidate scoring and Vapi for end-to-end voice AI interview sessions",
-        "Implemented KYC verification pipeline using Perfios with Aadhaar and PAN — a third-party enterprise-grade identity verification integration",
-        "Built workforce scheduling feature to manage candidate and interviewer availability across the platform",
-        "Designed 504-line multi-model Prisma schema on shared Supabase PostgreSQL with pgbouncer connection pooling (connection_limit=15)",
+        "Built the complete Reboo8 ClientPortal from scratch — a B2B admin dashboard where enterprise clients manage job opportunities, track candidates, handle billing plans (Starter / Growth / Enterprise), and get real-time notifications",
+        "Built AI-powered assessment and interview modules using Groq (LLaMA) for candidate scoring and Vapi for end-to-end voice AI interviews",
+        "Researched and compared 8-10 KYC providers and integrated Perfios for Aadhaar and PAN verification, selecting it for its superior API support and reliability",
+        "Built a workforce scheduling system with dual agent scoring — Badge Score (daily QA-based quality) and Reliability Score (punctuality and consistency) — with priority slot booking and automated surge pricing for SLA fulfilment",
+        "Built browser-level proctoring including fullscreen enforcement, tab-switch detection, violation counting, and continuous face verification",
       ],
     },
     {
@@ -69,11 +70,12 @@ export const DATA = {
       location: "Remote",
       title: "Backend Developer Intern",
       logoUrl: "/images/tappd-logo.png",
-      start: "July 2025",
-      end: "September 2025",
+      start: "Jul 2025",
+      end: "Sep 2025",
       description: [
-        "Built RESTful backend APIs in Node.js for core social discovery features of a social connection platform",
-        "Collaborated with frontend team on API design using Figma for design reference and FigJam for brainstorming sessions",
+        "Built RESTful backend APIs in Node.js for core social discovery features of the platform",
+        "Collaborated with frontend and design team on API design using Figma for design reference and Excalidraw for brainstorming sessions",
+        "Worked with the design team to finalise the Lo-Fi and Hi-Fi designs of the application",
       ],
     },
   ],
@@ -91,12 +93,38 @@ export const DATA = {
 
   projects: [
     {
+      title: "Reboo8 EvaluationSystem — AI Candidate Evaluation Platform",
+      href: "https://evalsystem-frontend-396641227373.asia-south1.run.app",
+      dates: "2025",
+      active: true,
+      description:
+        "An end-to-end AI-powered candidate evaluation platform. Candidates upload a resume, go through a proctored written assessment with AI-generated questions, and then a live AI voice interview — all in one flow. The system produces a complete score report with dimensional feedback.",
+      technologies: [
+        "Node.js",
+        "Express",
+        "Prisma",
+        "PostgreSQL",
+        "Groq (LLaMA)",
+        "Vapi",
+        "face-api.js",
+        "React",
+        "Socket.io",
+      ],
+      links: [
+        {
+          type: "Live Demo",
+          href: "https://evalsystem-frontend-396641227373.asia-south1.run.app",
+        },
+      ],
+      image: "/images/projects/EvaluationSystem.png",
+    },
+    {
       title: "Project Cursor — AI Collaborative IDE",
       href: "https://github.com/PiyushTiwari684/Ai_Chat_App",
       dates: "2024",
       active: true,
       description:
-        "A real-time collaborative development platform where multiple users write and execute code simultaneously in the browser. Features Google Gemini AI assistance, live code execution via WebContainer API, and real-time sync powered by Socket.io and Redis.",
+        "A real-time collaborative coding platform where multiple users can write and run code together in the browser. Powered by Google Gemini AI for assistance and WebContainer API for live code execution — no server needed to run code.",
       technologies: [
         "React",
         "Node.js",
@@ -105,7 +133,6 @@ export const DATA = {
         "Google Gemini",
         "WebContainer API",
         "MongoDB",
-        "Express.js",
         "JWT",
       ],
       links: [
@@ -119,7 +146,7 @@ export const DATA = {
       dates: "2024",
       active: true,
       description:
-        "A full-stack MERN job portal with dual roles — job seekers can search, filter and apply while recruiters post and manage listings. Features Redux state management, Cloudinary image uploads, and JWT authentication.",
+        "A full-stack job portal with two roles — recruiters post jobs and manage applicants, candidates search, apply, and track their applications. Built with MERN stack, JWT auth via httpOnly cookies, Redux Persist, and Cloudinary for file storage.",
       technologies: [
         "React",
         "Redux Toolkit",
@@ -129,40 +156,11 @@ export const DATA = {
         "JWT",
         "shadcn/ui",
         "Tailwind CSS",
-        "Express.js",
-        "Framer Motion",
       ],
       links: [
         { type: "GitHub", href: "https://github.com/PiyushTiwari684/Career_app" },
       ],
       image: "/images/projects/careerrise-preview.png",
-    },
-    {
-      title: "ClientPortal — B2B Admin Dashboard",
-      href: "https://clientportal-frontend-396641227373.asia-south1.run.app",
-      dates: "2025",
-      active: true,
-      description:
-        "A multi-tenant B2B admin dashboard where enterprise clients manage their entire hiring pipeline — job opportunities, candidate tracking, billing plans, support tickets, and real-time notifications. Built and shipped solo from research to production.",
-      technologies: [
-        "React 19",
-        "Node.js",
-        "Prisma ORM",
-        "PostgreSQL",
-        "TanStack Query",
-        "Radix UI",
-        "Socket.io",
-        "Tailwind CSS",
-        "Express.js",
-        "Supabase",
-      ],
-      links: [
-        {
-          type: "Live Demo",
-          href: "https://clientportal-frontend-396641227373.asia-south1.run.app",
-        },
-      ],
-      image: "/images/projects/EvaluationSystem.png",
     },
   ],
 
@@ -177,7 +175,7 @@ export const DATA = {
       "Radix UI",
       "shadcn/ui",
       "Framer Motion",
-      "Socket.io-client",
+      "Socket.io",
     ],
     backendAndAI: [
       "Node.js",
@@ -185,25 +183,29 @@ export const DATA = {
       "Prisma ORM",
       "PostgreSQL",
       "MongoDB",
-      "Redis",
       "JWT",
+      "bcrypt",
+      "Multer",
+      "Socket.io",
       "Groq (LLaMA)",
       "Vapi",
       "AssemblyAI",
       "Google Gemini",
-      "Cloudinary",
-      "SendGrid",
+      "Perfios (KYC)",
       "Supabase",
+      "SendGrid",
     ],
     tools: [
-      "VS Code",
+      "Git",
       "GitHub",
       "Figma",
-      "Notion",
+      "Excalidraw",
       "Postman",
-      "Claude",
+      "Notion",
+      "VS Code",
       "Docker",
       "GCP",
+      "Claude",
     ],
   },
 };

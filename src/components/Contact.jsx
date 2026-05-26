@@ -1,8 +1,10 @@
 import { motion } from "framer-motion";
-import { Mail } from "lucide-react";
+import { Mail, Phone } from "lucide-react";
 import { GithubIcon, LinkedinIcon } from "./Icons";
 import { DATA } from "../data/resume";
 import SectionHeader from "./SectionHeader";
+
+const phoneDigits = DATA.contact.phone.replace(/[^\d+]/g, "");
 
 export default function Contact() {
   return (
@@ -20,8 +22,8 @@ export default function Contact() {
 
         <p className="max-w-xl text-base leading-relaxed text-slate-secondary md:text-lg">
           I&apos;m currently open to new opportunities. Whether you have a
-          question, a project idea, or just want to say hi — my inbox is always
-          open.
+          project in mind, a role you think I&apos;d be a good fit for, or just
+          want to talk tech — feel free to reach out. I&apos;ll get back to you.
         </p>
 
         <a
@@ -31,7 +33,24 @@ export default function Contact() {
           Say Hello
         </a>
 
-        <div className="mt-10 flex items-center gap-6">
+        <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:gap-8">
+          <a
+            href={`mailto:${DATA.contact.email}`}
+            className="inline-flex items-center gap-2 font-mono text-sm text-slate-secondary hover:text-cyan transition-colors"
+          >
+            <Mail size={16} />
+            {DATA.contact.email}
+          </a>
+          <a
+            href={`tel:${phoneDigits}`}
+            className="inline-flex items-center gap-2 font-mono text-sm text-slate-secondary hover:text-cyan transition-colors"
+          >
+            <Phone size={16} />
+            {DATA.contact.phone}
+          </a>
+        </div>
+
+        <div className="mt-8 flex items-center gap-6">
           <a
             href={DATA.contact.social.GitHub.url}
             target="_blank"
@@ -56,6 +75,13 @@ export default function Contact() {
             className="text-slate-secondary hover:text-cyan transition-colors"
           >
             <Mail size={24} />
+          </a>
+          <a
+            href={`tel:${phoneDigits}`}
+            aria-label="Phone"
+            className="text-slate-secondary hover:text-cyan transition-colors"
+          >
+            <Phone size={24} />
           </a>
         </div>
       </motion.div>
