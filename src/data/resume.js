@@ -8,7 +8,7 @@ export const DATA = {
   summary:
     "I'm a Full Stack Developer based in Delhi NCR, currently building Reboo8 — a live AI-powered hiring platform used by real clients. I work across the full stack, from designing database schemas to shipping frontend features. I enjoy figuring out the right way to build something before writing a single line of code — which means a lot of research, a few whiteboards, and always asking why before how.",
   avatarUrl: "/images/piyush-avatar.jpg",
-  resumeUrl: "https://drive.google.com/file/d/1NDfBgoIf48H62zBbrx_XOjFphtJjm4UR/view?usp=sharing",
+  resumeUrl: "https://drive.google.com/file/d/1wRcJTmz2GV22T4kJipi15RpbxiY8MX1q/view?usp=sharing",
 
   navbar: [
     { href: "#about", label: "About" },
